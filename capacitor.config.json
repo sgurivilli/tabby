@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.tabby",
+  "appName": "Tabby",
+  "webDir": "www",
+  "backgroundColor": "#ff7a1a",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#ff7a1a",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#ff7a1a",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
